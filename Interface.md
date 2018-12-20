@@ -23,7 +23,7 @@ Example communication on the request connection:
 
 - `launch`
 
-  params: `{"stopOnEntry": stopOnEntry}`
+  params: `{"program": "D:\judy-ast/test/test1.jl" }`
 
   result: '{ }'
 
