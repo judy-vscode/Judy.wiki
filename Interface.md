@@ -95,6 +95,12 @@ Example communication on the request connection:
 
   params: `{ "exitCode": 0 }`
 
+- `output`
+
+  params: `{ "text": 'hello word', "filePath": "my/juliaTest.jl", "line":3, "column": 0 }`
+  
+  note: this event is to send some kind of output to adapter, and will be shown in debug console.
+
 ## some reminders   
 1. On Windows: add your Julia binary to VSCode Settings:  
 ```
